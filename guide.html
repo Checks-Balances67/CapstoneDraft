@@ -8,14 +8,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">g</span> good balance</a>
-      <nav class="site-nav" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"><span class="sr-only">Toggle navigation</span><span aria-hidden="true">☰</span></button>
+      <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
         <a class="nav-link" href="index.html">Home</a>
         <a class="nav-link current" href="guide.html" aria-current="page">The guide</a>
         <a class="nav-cta" href="index.html#planner">Try the budget planner <span aria-hidden="true">↗</span></a>
@@ -26,51 +28,50 @@
     <section class="guide-hero container" aria-labelledby="guide-title">
       <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> THE GOOD BALANCE FIELD GUIDE</p>
       <h1 id="guide-title">A budget that <span class="text-accent">works for you.</span></h1>
-      <p class="guide-intro">A budget is simply a plan for the money you have. It can help you cover today, prepare for tomorrow, and spend on the things you genuinely enjoy. Here’s a no-shame way to begin.</p>
+      <p class="guide-intro">A budget is simply a plan for the money you have. It can help you cover today, prepare for tomorrow, and spend on the things you genuinely enjoy. Here's a no-shame way to get started.</p>
       <div class="guide-meta"><span>5 minute read</span><span aria-hidden="true">·</span><span>Four practical steps</span><span class="guide-meta-tag">Save this for your next check-in</span></div>
     </section>
     <div class="container guide-layout">
       <aside class="guide-aside" aria-label="On this page">
         <p class="card-kicker">IN THIS GUIDE</p>
         <nav aria-label="Guide sections">
-          <a href="#start-here">01 &nbsp; Start with what’s real</a>
+          <a href="#start-here">01 &nbsp; Start with what's real</a>
           <a href="#flexible-plan">02 &nbsp; Make a flexible plan</a>
           <a href="#surprises">03 &nbsp; Leave room for life</a>
           <a href="#check-in">04 &nbsp; Check in, then adjust</a>
         </nav>
-        <div class="aside-tip"><span aria-hidden="true">✳</span><p>You don’t need special software. A notes app, paper, or the planner on our <a href="index.html#planner">home page</a> is enough.</p></div>
+        <div class="aside-tip"><span aria-hidden="true">✳</span><p>You don't need special software. A notes app, paper, or the planner on our <a href="index.html#planner">home page</a> is enough.</p></div>
       </aside>
       <article class="guide-article">
         <section id="start-here" class="guide-section" aria-labelledby="start-title">
-          <p class="step-label">01 / START WITH WHAT’S REAL</p><h2 id="start-title">Find your starting point</h2>
-          <p>Begin with what you actually take home in a typical month. If your pay changes from week to week, use a cautious estimate based on a slower month. You can always update it when you have more information.</p>
-          <p>Next, list the expenses that keep life running: housing, utilities, food, transport, phone, insurance, and minimum debt payments. Look at recent statements or receipts if that helps. Estimates are fine for a first pass.</p>
-          <div class="article-callout"><span aria-hidden="true">↳</span><p><strong>A kind reminder:</strong> Looking at your numbers is information gathering—not a test of how well you’ve done.</p></div>
+          <p class="step-label">01 / START WITH WHAT'S REAL</p><h2 id="start-title">Find your starting point</h2>
+          <p>Begin with what you actually take home in a typical month. If your pay changes from week to week, use a cautious estimate based on a slower month. You can always update it when you have a clearer picture.</p>
+          <p>Next, list the expenses that keep life running: housing, utilities, food, transport, phone, insurance, and minimum debt payments. Look at recent statements or receipts if that helps.</p>
+          <div class="article-callout"><span aria-hidden="true">↳</span><p><strong>A kind reminder:</strong> Looking at your numbers is information gathering—not a test of how well you've done.</p></div>
         </section>
         <section id="flexible-plan" class="guide-section" aria-labelledby="plan-title">
           <p class="step-label">02 / MAKE A FLEXIBLE PLAN</p><h2 id="plan-title">Give the rest a direction</h2>
-          <p>Once essentials are accounted for, decide what you want your remaining money to do. You might put some toward a savings goal, a debt payment above the minimum, or something fun you’ve been looking forward to. There isn’t one correct split.</p>
-          <p>A popular starting framework is 50% for needs, 30% for wants, and 20% for savings and debt goals. Treat it as a conversation starter—not a standard you have to meet. If housing costs take a bigger share where you live, adjust the framework to your circumstances.</p>
-          <h3>Make the plan specific</h3><p>“Save more” can feel hard to act on. “Set aside $15 after payday for a car repair fund” is a small, clear next step. Pick a number that feels doable, even if it’s modest. Consistency can matter more than a dramatic first deposit.</p>
+          <p>Once essentials are accounted for, decide what you want your remaining money to do. You might put some toward a savings goal, a debt payment above the minimum, or something fun you've been looking forward to.</p>
+          <p>A popular starting framework is 50% for needs, 30% for wants, and 20% for savings and debt goals. Treat it as a conversation starter—not a standard you have to meet. If housing costs or income make that split unrealistic, start somewhere honest and adjust.</p>
+          <h3>Make the plan specific</h3><p>“Save more” can feel hard to act on. “Set aside $15 after payday for a car repair fund” is a small, clear next step. Pick a number that feels doable for this month.</p>
         </section>
         <section id="surprises" class="guide-section" aria-labelledby="surprises-title">
           <p class="step-label">03 / LEAVE ROOM FOR LIFE</p><h2 id="surprises-title">Plan for the unplanned</h2>
-          <p>Real months include birthdays, school supplies, annual renewals, a prescription, or a repair you didn’t see coming. If you can, give irregular costs their own category and add a little to it regularly. When you know a larger bill is coming, dividing it into smaller monthly amounts can make it easier to prepare.</p>
-          <p>An emergency fund is a buffer for unexpected costs or a disruption in income. You can build one gradually; starting with a small, reachable target is still progress. If saving isn’t possible this month, that’s useful information too—focus on what’s essential and revisit the plan when you can.</p>
-          <div class="article-callout callout-peach"><span aria-hidden="true">✦</span><p><strong>Try this:</strong> Write down one irregular expense you paid in the last year. It may be less surprising next time if you plan for it.</p></div>
+          <p>Real months include birthdays, school supplies, annual renewals, a prescription, or a repair you didn't see coming. If you can, give irregular costs their own category and add a little each month.</p>
+          <p>An emergency fund is a buffer for unexpected costs or a disruption in income. You can build one gradually; starting with a small, reachable target is still progress. If saving isn't possible right now, use the goal to decide what to prioritize when money is available.</p>
+          <div class="article-callout callout-peach"><span aria-hidden="true">✦</span><p><strong>Try this:</strong> Write down one irregular expense you paid in the last year. It may be less surprising the second time around.</p></div>
         </section>
         <section id="check-in" class="guide-section" aria-labelledby="checkin-title">
           <p class="step-label">04 / CHECK IN, THEN ADJUST</p><h2 id="checkin-title">A plan can change with you</h2>
-          <p>Choose a regular moment—a few minutes on payday or once each weekend—to compare your plan with what happened. Notice what worked, what cost more than expected, and what you’d rather prioritize next time.</p>
-          <p>If a category runs over, move money from another category if it makes sense, or update your estimate for next month. You haven’t failed; you’ve learned something about your real expenses. A budget is a tool, not a promise that every month will go exactly to plan.</p>
-          <h3>Your next small step</h3><p>Choose one action you can take today: check your take-home pay, list a recurring bill, or set a reminder for a weekly money check-in. If you want to see your income and expenses side by side, try the <a href="index.html#planner">monthly snapshot planner</a>.</p>
+          <p>Choose a regular moment—a few minutes on payday or once each weekend—to compare your plan with what happened. Notice what worked, what cost more than expected, and what you'd rather change next month.</p>
+          <p>If a category runs over, move money from another category if it makes sense, or update your estimate for next month. You haven't failed; you've learned something about your real expenses.</p>
+          <h3>Your next small step</h3><p>Choose one action you can take today: check your take-home pay, list a recurring bill, or set a reminder for a weekly money check-in. If you want to see your plan in numbers, try the <a href="index.html#planner">budget snapshot</a>.</p>
         </section>
-        <section class="guide-disclaimer" aria-label="Important note"><p><strong>A note about this guide</strong><br>This page shares general educational information, not individualized financial, tax, or legal advice. Your situation is unique; consider talking with a qualified professional for advice about your circumstances.</p></section>
+        <section class="guide-disclaimer" aria-label="Important note"><p><strong>A note about this guide</strong><br>This page shares general educational information, not individualized financial, tax, or legal advice.</p></section>
       </article>
     </div>
-    <section class="guide-next container" aria-labelledby="next-title"><div><p class="eyebrow">Put the idea into practice</p><h2 id="next-title">Ready for a quick snapshot?</h2><p>Try your numbers in our simple monthly planner. Your entries stay in your browser.</p></div><a class="button button-dark" href="index.html#planner">Open the planner <span aria-hidden="true">→</span></a></section>
+    <section class="guide-next container" aria-labelledby="next-title"><div><p class="eyebrow">Put the idea into practice</p><h2 id="next-title">Ready for a quick snapshot?</h2><p>Try your numbers in the monthly planner and leave with a clearer starting point.</p></div><a class="button button-primary" href="index.html#planner">Open the budget planner <span aria-hidden="true">↗</span></a></section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">g</span> good balance</a><p>Made for real life, not perfect spreadsheets.</p><a class="footer-link" href="index.html">Back to home <span aria-hidden="true">→</span></a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">g</span> good balance</a><p>Made for real life, one small step at a time.</p><a class="footer-link" href="guide.html">Read the guide <span aria-hidden="true">↗</span></a></div></footer>
 </body>
 </html>
-
